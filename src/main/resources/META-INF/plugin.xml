@@ -1,0 +1,54 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
+    <id>com.newrain.theme</id>
+
+    <!-- Public plugin name should be written in Title Case.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
+    <name>Font-Damn</name>
+    <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
+    <vendor url="https://alex.sh.cn">newrain-zh</vendor>
+    <depends>com.intellij.modules.platform</depends>
+    <description>
+        - 🎨 **深色主题配色** - 精心设计的深色配色方案，保护眼睛
+        - 🖥️ **语法高亮** - 为多种编程语言提供优化的语法高亮
+        - 🔧 **主题切换** - 便捷的主题切换功能
+        - 🎯 **用户友好** - 简洁直观的用户界面</description>
+    <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
+         Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
+
+    <applicationListeners>
+<!--        <listener class="com.newrain.theme.glow.TabClickListener"
+                  topic="com.intellij.openapi.fileEditor.FileEditorManagerListener"/>-->
+        <listener class="com.newrain.theme.glow.TabSelectionListener"
+                  topic="com.intellij.openapi.fileEditor.FileEditorManagerListener"/>
+    </applicationListeners>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- 注册主题提供者 -->
+        <!-- 注册颜色方案 -->
+        <!--        <colorScheme name="Custom Dark" path="/colorSchemes/CustomDark.xml"/>-->
+        <!-- 注册项目启动活动 -->
+<!--        <projectActivity implementation="com.newrain.theme.ThemeStartupActivity"/>-->
+
+        <!-- 注册字体发光管理器项目活动 -->
+<!--        <projectActivity implementation="com.newrain.theme.glow.FontGlowManager"/>-->
+
+        <!-- 注册项目启动时的活动 -->
+<!--        <projectActivity implementation="com.newrain.theme.glow.ToolWindowTabListener"/>-->
+
+        <!-- 注册字体发光效果配置面板 -->
+        <applicationConfigurable
+                parentId="editor"
+                instance="com.newrain.theme.glow.FontGlowConfigurable"
+                id="com.newrain.theme.glow.FontGlowConfigurable"
+                displayName="Font-Damn"/>
+
+        <!-- 注册字体发光效果设置服务 -->
+        <applicationService serviceImplementation="com.newrain.theme.glow.FontGlowSettingsState"/>
+    </extensions>
+    <!-- Product and plugin compatibility requirements.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
+    <depends>com.intellij.modules.platform</depends>
+
+</idea-plugin>

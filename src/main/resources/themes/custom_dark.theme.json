@@ -1,0 +1,149 @@
+{
+  "name": "Custom Dark",
+  "dark": true,
+  "author": "zhiqin.zhang",
+  "editorScheme": "/colorSchemes/CustomDark.xml",
+  "colors": {
+    "primaryBackground": "#1e1f22",
+    "secondaryBackground": "#2b2d30",
+    "selectionBackground": "#4f5762",
+    "selectionInactiveBackground": "#3c3f41",
+    "borderColor": "#323537",
+    "separatorColor": "#2b2d30",
+    "focusColor": "#4a88c7",
+    "textColor": "#bcbec4",
+    "textInactiveColor": "#868a91",
+    "linkColor": "#589df6",
+    "successColor": "#5fb865",
+    "warningColor": "#dbb32d",
+    "errorColor": "#f97583"
+  },
+  "ui": {
+    "*": {
+      "background": "primaryBackground",
+      "foreground": "textColor",
+      "inactiveBackground": "secondaryBackground",
+      "disabledBackground": "secondaryBackground",
+      "selectionBackground": "selectionBackground",
+      "selectionForeground": "textColor",
+      "selectionInactiveBackground": "selectionInactiveBackground",
+      "borderColor": "borderColor",
+      "separatorColor": "separatorColor",
+      "focusColor": "focusColor",
+      "focusedBorderColor": "focusColor"
+    },
+    "ActionButton": {
+      "hoverBackground": "selectionBackground",
+      "hoverBorderColor": "focusColor",
+      "pressedBackground": "selectionInactiveBackground",
+      "pressedBorderColor": "focusColor"
+    },
+    "Button": {
+      "background": "secondaryBackground",
+      "foreground": "textColor",
+      "shadowColor": "borderColor",
+      "disabledBorderColor": "borderColor",
+      "focusedBorderColor": "focusColor",
+      "default": {
+        "background": "focusColor",
+        "foreground": "#ffffff",
+        "borderColor": "focusColor",
+        "focusColor": "focusColor",
+        "focusedBorderColor": "focusColor"
+      }
+    },
+    "ComboBox": {
+      "background": "secondaryBackground",
+      "foreground": "textColor",
+      "ArrowButton": {
+        "background": "secondaryBackground",
+        "disabledIconColor": "textInactiveColor",
+        "iconColor": "textColor"
+      }
+    },
+    "TextField": {
+      "background": "secondaryBackground",
+      "foreground": "textColor",
+      "caretForeground": "textColor",
+      "selectionBackground": "selectionBackground",
+      "selectionForeground": "textColor"
+    },
+    "Tree": {
+      "background": "primaryBackground",
+      "foreground": "textColor",
+      "selectionBackground": "selectionBackground",
+      "selectionForeground": "textColor",
+      "rowHeight": 22
+    },
+    "List": {
+      "background": "primaryBackground",
+      "foreground": "textColor",
+      "selectionBackground": "selectionBackground",
+      "selectionForeground": "textColor"
+    },
+    "Table": {
+      "background": "primaryBackground",
+      "foreground": "textColor",
+      "selectionBackground": "selectionBackground",
+      "selectionForeground": "textColor",
+      "gridColor": "borderColor"
+    },
+    "Panel": {
+      "background": "primaryBackground",
+      "foreground": "textColor"
+    },
+    "TabbedPane": {
+      "background": "primaryBackground",
+      "foreground": "textColor",
+      "selectedBackground": "secondaryBackground",
+      "hoverColor": "selectionBackground",
+      "focusColor": "focusColor"
+    },
+    "ToolBar": {
+      "background": "secondaryBackground",
+      "borderColor": "borderColor"
+    },
+    "MenuBar": {
+      "background": "secondaryBackground",
+      "foreground": "textColor",
+      "borderColor": "borderColor"
+    },
+    "Menu": {
+      "background": "secondaryBackground",
+      "foreground": "textColor",
+      "selectionBackground": "selectionBackground",
+      "selectionForeground": "textColor",
+      "borderColor": "borderColor"
+    },
+    "MenuItem": {
+      "background": "secondaryBackground",
+      "foreground": "textColor",
+      "selectionBackground": "selectionBackground",
+      "selectionForeground": "textColor"
+    },
+    "Separator": {
+      "separatorColor": "separatorColor"
+    },
+    "ScrollPane": {
+      "background": "primaryBackground"
+    },
+    "ScrollBar": {
+      "background": "primaryBackground",
+      "Thumb": {
+        "background": "borderColor",
+        "hoverBackground": "selectionBackground"
+      },
+      "track": "primaryBackground"
+    }
+  },
+  "icons": {
+    "ColorPalette": {
+      "Actions.Grey": "textInactiveColor",
+      "Actions.Red": "errorColor",
+      "Actions.Yellow": "warningColor",
+      "Actions.Green": "successColor",
+      "Actions.Blue": "linkColor",
+      "Actions.GreyInline.Dark": "textInactiveColor"
+    }
+  }
+}
